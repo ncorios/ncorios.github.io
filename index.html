@@ -4,37 +4,82 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>nico rios</title>
-    <style>
-        body {
-            font-family: "Times New Roman", Times, serif;
-            max-width: 640px;
-            margin: 4rem auto;
-            padding: 0 1.5rem;
-            line-height: 1.6;
-            color: #222;
-        }
-        a { color: #0066cc; }
-        h1 { margin-bottom: 0.2rem; }
-        .subtitle { color: #666; margin-top: 0; }
-        ul { padding-left: 1.2rem; }
-    </style>
+    <meta name="description" content="nico rios: mit physics, robotics, and music.">
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <h1>nico rios</h1>
-    <p class="subtitle">mit '29 · 6-4 · ai + robotics</p>
+    <section class="intro">
+        <div class="intro-text">
+        <h1>nico rios</h1>
 
-    <p>
-        cs undergrad at mit (course 6-4). interested in embodied robotics, ai safety, and all things music. currently doing misti research at
-        universidad panamericana on control methods for a quadruped.
-    </p>
+        <p>mit course 8 (physics) and maybe course 2 (mechanical engineering).</p>
+
+        <p>
+            interested in embodied robotics, physics, ai safety, and all things music. i've worked on
+            locomotion, manipulation, and competition robotics.
+        </p>
+
+        <p>
+            i live on <a href="https://putz.mit.edu/">putz</a>: <em>committed to overdesign</em>.
+            mit's best living group. we build cool things and dj cool music.
+        </p>
+
+        <p>
+            currently waiting for iap 27 at mit where i will be taking classical mechanics ii,
+            working on next year's
+            <a href="https://alum.mit.edu/sites/default/files/images/PXL_20240826_044419100_2024_crop.jpg">ec build</a>,
+            and playing with real robots.
+        </p>
+        </div>
+
+        <img class="photo" src="nico.jpg" alt="nico rios" width="720" height="829">
+    </section>
+
+    <h2>projects</h2>
+
+    <div class="clips">
+        <figure style="flex: 940">
+            <video src="teleop.mp4" width="940" height="640" autoplay loop muted playsinline
+                   aria-label="a simulated robot arm moving a can between bins, driven by a hand in front of an iphone camera"></video>
+            <figcaption>iphone-teleop: my hand drives the arm</figcaption>
+        </figure>
+        <figure style="flex: 640">
+            <video src="dogzilla-walk.mp4" width="640" height="640" autoplay loop muted playsinline
+                   aria-label="a simulated quadruped robot walking forward"></video>
+            <figcaption>dogzilla-control: learned walking policy</figcaption>
+        </figure>
+    </div>
+
+    <ul>
+        <li>
+            <a href="https://github.com/ncorios/cosmos-residual">cosmos-residual</a>:
+            offline residual rl on top of a frozen 2b-parameter video-model policy in robocasa.
+        </li>
+        <li>
+            <a href="https://github.com/ncorios/IPhone-Teleop">iphone-teleop</a>:
+            teleoperating a franka panda with one hand in front of an iphone, then training policies on the demos.
+        </li>
+        <li>
+            <a href="https://github.com/ncorios/dogzilla-control">dogzilla-control</a>:
+            teaching a 12-dof quadruped to walk in mujoco with ppo, next to a pid baseline.
+        </li>
+        <li>
+            <a href="https://github.com/ncorios/pid-arm">pid-arm</a>:
+            a 1-dof arm under gravity in pure numpy, built to learn control from first principles.
+        </li>
+    </ul>
+
+    <h2>music</h2>
+    <p><a href="https://www.instagram.com/imglowingyourethereason/">music instagram</a></p>
+    <p>i'll add stuff here when i finally release something &lt;3.</p>
 
     <h2>links</h2>
     <ul>
+        <li><a href="Nico_Rios_Resume.pdf">resume</a></li>
         <li><a href="https://github.com/ncorios">github</a></li>
+        <li><a href="https://x.com/nriosa">twitter</a></li>
+        <li><a href="https://www.linkedin.com/in/nico-rios">linkedin</a></li>
         <li>email: nicorios [at] mit [dot] edu</li>
     </ul>
-
-    <h2>writing</h2>
-    <p><em>coming soon. come back for cool robots and my awesome music.</em></p>
 </body>
 </html>
